@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "19:09:12",
+    "question": "Do you love CC?",
+    "topic": "Programming",
+    "confidence": "8.0%"
+  },
+  {
+    "timestamp": "19:09:25",
+    "question": "How much you love sissy",
+    "topic": "Other",
+    "confidence": "2.2%"
+  },
+  {
+    "timestamp": "19:09:45",
+    "question": "Oh, for those of you who don't believe me, you should believe me. Oh, for those of you who don't believe me, you should believe me. We want you to believe me.",
+    "topic": "Other",
+    "confidence": "30.8%"
+  },
+  {
+    "timestamp": "19:09:59",
+    "question": "You should believe me, oh, for those...",
+    "topic": "Mathematics",
+    "confidence": "15.2%"
+  }
+]

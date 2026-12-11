@@ -1,0 +1,13 @@
+streamlit
+opencv-python
+deepface
+openai-whisper
+transformers
+torch
+scikit-learn
+pandas
+numpy
+Pillow
+sounddevice
+soundfile
+tf-keras
